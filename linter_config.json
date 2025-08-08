@@ -1,0 +1,223 @@
+{
+  "relative_words": [
+    "currently",
+    "recently", 
+    "now",
+    "lately",
+    "nowadays",
+    "these days",
+    "at present",
+    "presently",
+    "today",
+    "last year",
+    "this year",
+    "last month",
+    "this month",
+    "last week", 
+    "this week",
+    "yesterday",
+    "tomorrow",
+    "next week",
+    "next month",
+    "next year",
+    "soon",
+    "shortly",
+    "eventually",
+    "in the near future",
+    "in the coming months"
+  ],
+  
+  "banned_words": [
+    "revolutionary",
+    "seamlessly",
+    "seamless", 
+    "exponential",
+    "exponentially",
+    "leverage",
+    "poised",
+    "boasts",
+    "unicorn",
+    "our",
+    "i",
+    "you", 
+    "ultimately",
+    "disruptive",
+    "game-changing",
+    "cutting-edge",
+    "state-of-the-art",
+    "innovative",
+    "groundbreaking",
+    "paradigm",
+    "synergy",
+    "optimize",
+    "maximize",
+    "utilize",
+    "facilitate",
+    "enhance",
+    "robust",
+    "scalable",
+    "mission-critical"
+  ],
+  
+  "banned_phrases": [
+    "has been",
+    "has shown", 
+    "has seen",
+    "that included",
+    "as well as",
+    "in order to",
+    "due to the fact that",
+    "it is important to note",
+    "it should be noted",
+    "needless to say",
+    "goes without saying",
+    "at the end of the day",
+    "when all is said and done",
+    "the fact of the matter is",
+    "for all intents and purposes"
+  ],
+  
+  "number_words": {
+    "1": "one",
+    "2": "two", 
+    "3": "three",
+    "4": "four",
+    "5": "five",
+    "6": "six",
+    "7": "seven",
+    "8": "eight",
+    "9": "nine"
+  },
+
+  "style_corrections": {
+    "early stage": "early-stage",
+    "series a": "Series A",
+    "series b": "Series B", 
+    "series c": "Series C",
+    "series d": "Series D",
+    "series e": "Series E",
+    "series f": "Series F",
+    "series g": "Series G",
+    "U.S.": "US",
+    "cofounder": "co-founder",
+    "cofounded": "co-founded",
+    "cofounding": "co-founding",
+    "COVID": "COVID-19",
+    "the pandemic": "COVID-19",
+    "eCommerce": "ecommerce",
+    "e-commerce": "ecommerce",
+    "E-commerce": "ecommerce",
+    "E-Commerce": "ecommerce",
+    "LiDAR": "lidar",
+    "LIDAR": "lidar",
+    "start-up": "startup",
+    "start up": "startup"
+  },
+
+  "punctuation_rules": {
+    "enforce_parenthetical_periods_outside": true,
+    "enforce_am_pm_lowercase": true,
+    "enforce_possessive_s_after_s": true,
+    "enforce_decades_no_apostrophe": true
+  },
+  
+  "currency_range_rules": {
+    "spell_out_currency_ranges": true,
+    "repeat_currency_symbol": true
+  },
+
+  "title_case_words": [
+    "Chief Executive Officer",
+    "Chief Financial Officer", 
+    "Chief Technology Officer",
+    "Chief Operating Officer",
+    "Chief Marketing Officer",
+    "Chief Revenue Officer",
+    "Chief Product Officer",
+    "Chief Data Officer",
+    "Chief Information Officer",
+    "Chief Security Officer",
+    "General Partner",
+    "Managing Director",
+    "Vice President",
+    "Senior Vice President",
+    "Executive Vice President"
+  ],
+  
+  "rule_settings": {
+    "dash_spacing": {
+      "enabled": true,
+      "severity": "error"
+    },
+    "quotation_periods": {
+      "enabled": true,
+      "severity": "error"
+    },
+    "relative_time_words": {
+      "enabled": true,
+      "severity": "warning"
+    },
+    "number_formatting": {
+      "enabled": true,
+      "severity": "error",
+      "spell_out_singles": true,
+      "use_uppercase_k": true,
+      "max_decimal_places": 1
+    },
+    "google_highlight_urls": {
+      "enabled": true,
+      "severity": "error"
+    },
+    "hyperlink_length": {
+      "enabled": true,
+      "severity": "error",
+      "max_words": 3,
+      "source_link_exception": true
+    },
+    "banned_language": {
+      "enabled": true,
+      "severity": "error",
+      "exclude_urls": true
+    },
+    "oxford_comma": {
+      "enabled": true,
+      "severity": "error"
+    },
+    "cofounder_hyphenation": {
+      "enabled": true,
+      "severity": "error"
+    },
+    "style_corrections": {
+      "enabled": true,
+      "severity": "error"
+    },
+    "punctuation_rules": {
+      "enabled": true,
+      "severity": "error"
+    },
+    "currency_ranges": {
+      "enabled": true,
+      "severity": "error"
+    },
+    "title_case": {
+      "enabled": true,
+      "severity": "warning"
+    }
+  },
+  
+  "linter_settings": {
+    "max_violations": 1000,
+    "max_context_length": 50,
+    "ignore_code_blocks": true,
+    "ignore_inline_code": true,
+    "case_sensitive_words": false
+  },
+  
+  "output_settings": {
+    "include_statistics": true,
+    "group_by_severity": true,
+    "show_rule_breakdown": true,
+    "include_suggestions": true,
+    "max_violations_displayed": 100
+  }
+}

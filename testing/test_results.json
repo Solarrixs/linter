@@ -1,0 +1,1103 @@
+{
+  "timestamp": "2025-08-08T16:29:56.742083",
+  "total_violations": 114,
+  "total_rules_tested": 27,
+  "passed_rules": 27,
+  "failed_rules": 0,
+  "new_rules": 0,
+  "missing_rules": 0,
+  "rule_results": {
+    "R001": {
+      "rule_id": "R001",
+      "rule_name": "Dash Spacing",
+      "violations_found": 7,
+      "expected_min": 4,
+      "expected_max": 8,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 7,
+          "column": 14,
+          "message": "En/em dashes must have spaces around them",
+          "context": "...is is wrong\u2013no spaces a...",
+          "suggestion": "Change 'g\u2013n' to 'g \u2013 n'"
+        },
+        {
+          "line_number": 8,
+          "column": 14,
+          "message": "En/em dashes must have spaces around them",
+          "context": "...ong spacing \u2013before only...",
+          "suggestion": "Change 'g \u2013b' to 'g \u2013 b'"
+        },
+        {
+          "line_number": 9,
+          "column": 14,
+          "message": "En/em dashes must have spaces around them",
+          "context": "...ong spacing\u2013 after only ...",
+          "suggestion": "Change 'g\u2013 a' to 'g \u2013 a'"
+        },
+        {
+          "line_number": 10,
+          "column": 9,
+          "message": "En/em dashes must have spaces around them",
+          "context": "...- Multiple\u2013issues\u2013in\u2013o...",
+          "suggestion": "Change 'e\u2013i' to 'e \u2013 i'"
+        },
+        {
+          "line_number": 10,
+          "column": 16,
+          "message": "En/em dashes must have spaces around them",
+          "context": "...iple\u2013issues\u2013in\u2013one\u2013line...",
+          "suggestion": "Change 's\u2013i' to 's \u2013 i'"
+        },
+        {
+          "line_number": 10,
+          "column": 19,
+          "message": "En/em dashes must have spaces around them",
+          "context": "...e\u2013issues\u2013in\u2013one\u2013line...",
+          "suggestion": "Change 'n\u2013o' to 'n \u2013 o'"
+        },
+        {
+          "line_number": 10,
+          "column": 23,
+          "message": "En/em dashes must have spaces around them",
+          "context": "...sues\u2013in\u2013one\u2013line...",
+          "suggestion": "Change 'e\u2013l' to 'e \u2013 l'"
+        }
+      ],
+      "notes": ""
+    },
+    "R002": {
+      "rule_id": "R002",
+      "rule_name": "Quotation Period Placement",
+      "violations_found": 3,
+      "expected_min": 3,
+      "expected_max": 5,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 26,
+          "column": 10,
+          "message": "Periods should go inside quotation marks",
+          "context": "...- He said \"this is wrong\"....",
+          "suggestion": "Change \"this is wrong\". to \"this is wrong.\""
+        },
+        {
+          "line_number": 27,
+          "column": 23,
+          "message": "Periods should go inside quotation marks",
+          "context": "...mentioned \"key findings\"....",
+          "suggestion": "Change \"key findings\". to \"key findings.\""
+        },
+        {
+          "line_number": 28,
+          "column": 28,
+          "message": "Periods should go inside quotation marks",
+          "context": "...ions\" and \"problems\"....",
+          "suggestion": "Change \"problems\". to \"problems.\""
+        }
+      ],
+      "notes": ""
+    },
+    "R003": {
+      "rule_id": "R003",
+      "rule_name": "Relative Time Words",
+      "violations_found": 11,
+      "expected_min": 4,
+      "expected_max": 15,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 44,
+          "column": 26,
+          "message": "Avoid relative time word 'recently' - use specific dates",
+          "context": "...ny was founded recently....",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 45,
+          "column": 22,
+          "message": "Avoid relative time word 'last year' - use specific dates",
+          "context": "...raised funding last year....",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 46,
+          "column": 2,
+          "message": "Avoid relative time word 'Currently' - use specific dates",
+          "context": "...- Currently, the market is...",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 47,
+          "column": 23,
+          "message": "Avoid relative time word 'this month' - use specific dates",
+          "context": "...oduct launched this month....",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 56,
+          "column": 3,
+          "message": "Avoid relative time word 'Currently' - use specific dates",
+          "context": "...- \"Currently\" in technical ...",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 57,
+          "column": 23,
+          "message": "Avoid relative time word 'recently' - use specific dates",
+          "context": "...ical context: \"recently discovered\" fo...",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 193,
+          "column": 24,
+          "message": "Avoid relative time word 'next year' - use specific dates",
+          "context": "...g for series c next year....",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 198,
+          "column": 24,
+          "message": "Avoid relative time word 'next year' - use specific dates",
+          "context": "...g for Series C next year....",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 248,
+          "column": 22,
+          "message": "Avoid relative time word 'today' - use specific dates",
+          "context": "...ine is 5:45 PM today....",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 253,
+          "column": 24,
+          "message": "Avoid relative time word 'today' - use specific dates",
+          "context": "...e is 5:45 p.m. today....",
+          "suggestion": "Replace with specific timestamp or date"
+        },
+        {
+          "line_number": 349,
+          "column": 43,
+          "message": "Avoid relative time word 'last year' - use specific dates",
+          "context": "...ries a funding last year at 2:00 PM (ap...",
+          "suggestion": "Replace with specific timestamp or date"
+        }
+      ],
+      "notes": ""
+    },
+    "R004a": {
+      "rule_id": "R004a",
+      "rule_name": "Single Digit Numbers",
+      "violations_found": 21,
+      "expected_min": 3,
+      "expected_max": 25,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 23,
+          "column": 8,
+          "message": "Numbers 1-9 should be spelled out: '2'",
+          "context": "...## Rule 2: Quotati...",
+          "suggestion": "Change '2' to 'two'"
+        },
+        {
+          "line_number": 41,
+          "column": 8,
+          "message": "Numbers 1-9 should be spelled out: '3'",
+          "context": "...## Rule 3: Relativ...",
+          "suggestion": "Change '3' to 'three'"
+        },
+        {
+          "line_number": 61,
+          "column": 8,
+          "message": "Numbers 1-9 should be spelled out: '4'",
+          "context": "...## Rule 4: Number ...",
+          "suggestion": "Change '4' to 'four'"
+        },
+        {
+          "line_number": 61,
+          "column": 41,
+          "message": "Numbers 1-9 should be spelled out: '9'",
+          "context": "...Numbers 1-9 should b...",
+          "suggestion": "Change '9' to 'nine'"
+        },
+        {
+          "line_number": 64,
+          "column": 18,
+          "message": "Numbers 1-9 should be spelled out: '5'",
+          "context": "...mpany has 5 employee...",
+          "suggestion": "Change '5' to 'five'"
+        },
+        {
+          "line_number": 65,
+          "column": 14,
+          "message": "Numbers 1-9 should be spelled out: '3'",
+          "context": "...ey raised 3 rounds o...",
+          "suggestion": "Change '3' to 'three'"
+        },
+        {
+          "line_number": 66,
+          "column": 12,
+          "message": "Numbers 1-9 should be spelled out: '9'",
+          "context": "...There are 9 board me...",
+          "suggestion": "Change '9' to 'nine'"
+        },
+        {
+          "line_number": 84,
+          "column": 2,
+          "message": "Numbers 1-9 should be spelled out: '5'",
+          "context": "...- 5:00 p.m. ...",
+          "suggestion": "Change '5' to 'five'"
+        },
+        {
+          "line_number": 89,
+          "column": 8,
+          "message": "Numbers 1-9 should be spelled out: '5'",
+          "context": "...## Rule 5: Google ...",
+          "suggestion": "Change '5' to 'five'"
+        },
+        {
+          "line_number": 121,
+          "column": 8,
+          "message": "Numbers 1-9 should be spelled out: '7'",
+          "context": "...## Rule 7: Banned ...",
+          "suggestion": "Change '7' to 'seven'"
+        },
+        {
+          "line_number": 146,
+          "column": 8,
+          "message": "Numbers 1-9 should be spelled out: '8'",
+          "context": "...## Rule 8: Oxford ...",
+          "suggestion": "Change '8' to 'eight'"
+        },
+        {
+          "line_number": 163,
+          "column": 8,
+          "message": "Numbers 1-9 should be spelled out: '9'",
+          "context": "...## Rule 9: Co-foun...",
+          "suggestion": "Change '9' to 'nine'"
+        },
+        {
+          "line_number": 246,
+          "column": 20,
+          "message": "Numbers 1-9 should be spelled out: '3'",
+          "context": "...ing is at 3:00 PM....",
+          "suggestion": "Change '3' to 'three'"
+        },
+        {
+          "line_number": 247,
+          "column": 23,
+          "message": "Numbers 1-9 should be spelled out: '9'",
+          "context": "...starts at 9:30 AM....",
+          "suggestion": "Change '9' to 'nine'"
+        },
+        {
+          "line_number": 248,
+          "column": 14,
+          "message": "Numbers 1-9 should be spelled out: '5'",
+          "context": "...adline is 5:45 PM to...",
+          "suggestion": "Change '5' to 'five'"
+        },
+        {
+          "line_number": 251,
+          "column": 20,
+          "message": "Numbers 1-9 should be spelled out: '3'",
+          "context": "...ing is at 3:00 p.m....",
+          "suggestion": "Change '3' to 'three'"
+        },
+        {
+          "line_number": 252,
+          "column": 23,
+          "message": "Numbers 1-9 should be spelled out: '9'",
+          "context": "...starts at 9:30 a.m....",
+          "suggestion": "Change '9' to 'nine'"
+        },
+        {
+          "line_number": 253,
+          "column": 14,
+          "message": "Numbers 1-9 should be spelled out: '5'",
+          "context": "...adline is 5:45 p.m. ...",
+          "suggestion": "Change '5' to 'five'"
+        },
+        {
+          "line_number": 297,
+          "column": 42,
+          "message": "Numbers 1-9 should be spelled out: '9'",
+          "context": "...ell out 1-9 and repe...",
+          "suggestion": "Change '9' to 'nine'"
+        },
+        {
+          "line_number": 349,
+          "column": 6,
+          "message": "Numbers 1-9 should be spelled out: '3'",
+          "context": "...- The 3 cofounde...",
+          "suggestion": "Change '3' to 'three'"
+        },
+        {
+          "line_number": 357,
+          "column": 7,
+          "message": "Numbers 1-9 should be spelled out: '5'",
+          "context": "...- Page 5 of the d...",
+          "suggestion": "Change '5' to 'five'"
+        }
+      ],
+      "notes": ""
+    },
+    "R004b": {
+      "rule_id": "R004b",
+      "rule_name": "Thousand Notation",
+      "violations_found": 0,
+      "expected_min": 0,
+      "expected_max": 2,
+      "status": "PASS",
+      "violations": [],
+      "notes": ""
+    },
+    "R004c": {
+      "rule_id": "R004c",
+      "rule_name": "Thousand Notation Case",
+      "violations_found": 0,
+      "expected_min": 0,
+      "expected_max": 2,
+      "status": "PASS",
+      "violations": [],
+      "notes": ""
+    },
+    "R004d": {
+      "rule_id": "R004d",
+      "rule_name": "Decimal Precision",
+      "violations_found": 0,
+      "expected_min": 0,
+      "expected_max": 2,
+      "status": "PASS",
+      "violations": [],
+      "notes": ""
+    },
+    "R004e": {
+      "rule_id": "R004e",
+      "rule_name": "Currency Precision",
+      "violations_found": 0,
+      "expected_min": 0,
+      "expected_max": 2,
+      "status": "PASS",
+      "violations": [],
+      "notes": ""
+    },
+    "R005": {
+      "rule_id": "R005",
+      "rule_name": "Google Highlight URLs",
+      "violations_found": 2,
+      "expected_min": 2,
+      "expected_max": 4,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 92,
+          "column": 2,
+          "message": "Remove Google text highlight from URL",
+          "context": "...- [Example link](https://...m/page#:~:text=highlight)...",
+          "suggestion": "Clean URL: remove '#:~:' portion from https://example.com/page#:~:text=highlight"
+        },
+        {
+          "line_number": 93,
+          "column": 2,
+          "message": "Remove Google text highlight from URL",
+          "context": "...- [Another example](https...ment#:~:text=some%20text)...",
+          "suggestion": "Clean URL: remove '#:~:' portion from https://docs.google.com/document#:~:text=some%20text"
+        }
+      ],
+      "notes": ""
+    },
+    "R006": {
+      "rule_id": "R006",
+      "rule_name": "Hyperlink Length",
+      "violations_found": 2,
+      "expected_min": 2,
+      "expected_max": 4,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 107,
+          "column": 2,
+          "message": "Hyperlink text too long (11 words) - should be 1-3 words",
+          "context": "...- [This is a very long hy...mit](https://example.com)...",
+          "suggestion": "Shorten 'This is a very long hyperlink text that exceeds the limit' to 1-3 key words"
+        },
+        {
+          "line_number": 108,
+          "column": 2,
+          "message": "Hyperlink text too long (7 words) - should be 1-3 words",
+          "context": "...- [Another example of ove...ext](https://example.com)...",
+          "suggestion": "Shorten 'Another example of overly long link text' to 1-3 key words"
+        }
+      ],
+      "notes": ""
+    },
+    "R007a": {
+      "rule_id": "R007a",
+      "rule_name": "Banned Words",
+      "violations_found": 12,
+      "expected_min": 5,
+      "expected_max": 15,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 124,
+          "column": 7,
+          "message": "Avoid subjective/marketing word: 'revolutionary'",
+          "context": "...- This revolutionary platform is se...",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 124,
+          "column": 33,
+          "message": "Avoid subjective/marketing word: 'seamless'",
+          "context": "...ry platform is seamless....",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 125,
+          "column": 2,
+          "message": "Avoid subjective/marketing word: 'Our'",
+          "context": "...- Our exponential gr...",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 125,
+          "column": 6,
+          "message": "Avoid subjective/marketing word: 'exponential'",
+          "context": "...- Our exponential growth leverag...",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 125,
+          "column": 35,
+          "message": "Avoid subjective/marketing word: 'synergy'",
+          "context": "...owth leverages synergy....",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 126,
+          "column": 14,
+          "message": "Avoid subjective/marketing word: 'boasts'",
+          "context": "...- The company boasts innovative sol...",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 126,
+          "column": 21,
+          "message": "Avoid subjective/marketing word: 'innovative'",
+          "context": "...company boasts innovative solutions....",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 127,
+          "column": 5,
+          "message": "Avoid subjective/marketing word: 'ultimately'",
+          "context": "...- We ultimately facilitate rob...",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 127,
+          "column": 16,
+          "message": "Avoid subjective/marketing word: 'facilitate'",
+          "context": "... We ultimately facilitate robust optimiz...",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 127,
+          "column": 27,
+          "message": "Avoid subjective/marketing word: 'robust'",
+          "context": "...ely facilitate robust optimization....",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 141,
+          "column": 3,
+          "message": "Avoid subjective/marketing word: 'Revolutionary'",
+          "context": "...- \"Revolutionary War\" (historic...",
+          "suggestion": "Replace with objective, specific language"
+        },
+        {
+          "line_number": 218,
+          "column": 29,
+          "message": "Avoid subjective/marketing word: 'robust'",
+          "context": "...ce solution is robust....",
+          "suggestion": "Replace with objective, specific language"
+        }
+      ],
+      "notes": ""
+    },
+    "R007b": {
+      "rule_id": "R007b",
+      "rule_name": "Banned Phrases",
+      "violations_found": 4,
+      "expected_min": 3,
+      "expected_max": 8,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 128,
+          "column": 14,
+          "message": "Avoid vague phrase: 'has been'",
+          "context": "...- The startup has been growing rapidl...",
+          "suggestion": "Replace with specific, factual language"
+        },
+        {
+          "line_number": 129,
+          "column": 14,
+          "message": "Avoid vague phrase: 'has shown'",
+          "context": "...- The product has shown great promise....",
+          "suggestion": "Replace with specific, factual language"
+        },
+        {
+          "line_number": 130,
+          "column": 2,
+          "message": "Avoid vague phrase: 'That included'",
+          "context": "...- That included several key fe...",
+          "suggestion": "Replace with specific, factual language"
+        },
+        {
+          "line_number": 131,
+          "column": 11,
+          "message": "Avoid vague phrase: 'as well as'",
+          "context": "...- The team as well as the investors ...",
+          "suggestion": "Replace with specific, factual language"
+        }
+      ],
+      "notes": ""
+    },
+    "R008": {
+      "rule_id": "R008",
+      "rule_name": "Oxford Comma",
+      "violations_found": 3,
+      "expected_min": 3,
+      "expected_max": 5,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 149,
+          "column": 20,
+          "message": "Missing Oxford comma in list",
+          "context": "...any sells software, hardware and services....",
+          "suggestion": "Change 'hardware and services' to 'hardware, and services'"
+        },
+        {
+          "line_number": 150,
+          "column": 13,
+          "message": "Missing Oxford comma in list",
+          "context": "...hey hired engineers, desi...ers and product managers....",
+          "suggestion": "Change 'designers and product' to 'designers, and product'"
+        },
+        {
+          "line_number": 151,
+          "column": 23,
+          "message": "Missing Oxford comma in list",
+          "context": "...s include analytics, reporting and dashboards....",
+          "suggestion": "Change 'reporting and dashboards' to 'reporting, and dashboards'"
+        }
+      ],
+      "notes": ""
+    },
+    "R009": {
+      "rule_id": "R009",
+      "rule_name": "Co-founder Hyphenation",
+      "violations_found": 4,
+      "expected_min": 3,
+      "expected_max": 5,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 163,
+          "column": 58,
+          "message": "Use 'co-founder' instead of 'cofounder'",
+          "context": "...der\" not \"cofounder\"...",
+          "suggestion": "Change 'cofounder' to 'co-founder'"
+        },
+        {
+          "line_number": 166,
+          "column": 6,
+          "message": "Use 'co-founder' instead of 'cofounder'",
+          "context": "...- The cofounder started t...",
+          "suggestion": "Change 'cofounder' to 'co-founder'"
+        },
+        {
+          "line_number": 167,
+          "column": 6,
+          "message": "Use 'co-founded' instead of 'cofounded'",
+          "context": "...- She cofounded the start...",
+          "suggestion": "Change 'cofounded' to 'co-founded'"
+        },
+        {
+          "line_number": 168,
+          "column": 11,
+          "message": "Use 'co-founding' instead of 'cofounding'",
+          "context": "... They are cofounding a new ven...",
+          "suggestion": "Change 'cofounding' to 'co-founding'"
+        }
+      ],
+      "notes": ""
+    },
+    "R010a": {
+      "rule_id": "R010a",
+      "rule_name": "Early Stage Hyphenation",
+      "violations_found": 4,
+      "expected_min": 2,
+      "expected_max": 4,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 182,
+          "column": 4,
+          "message": "Use 'early-stage' instead of 'early stage'",
+          "context": "...### Early Stage Violation...",
+          "suggestion": "Change 'Early Stage' to 'early-stage'"
+        },
+        {
+          "line_number": 183,
+          "column": 20,
+          "message": "Use 'early-stage' instead of 'early stage'",
+          "context": "...any is in early stage developme...",
+          "suggestion": "Change 'early stage' to 'early-stage'"
+        },
+        {
+          "line_number": 184,
+          "column": 7,
+          "message": "Use 'early-stage' instead of 'early stage'",
+          "context": "...- This early stage startup s...",
+          "suggestion": "Change 'early stage' to 'early-stage'"
+        },
+        {
+          "line_number": 186,
+          "column": 4,
+          "message": "Use 'early-stage' instead of 'early stage'",
+          "context": "...### Early Stage Correct (...",
+          "suggestion": "Change 'Early Stage' to 'early-stage'"
+        }
+      ],
+      "notes": ""
+    },
+    "R010b": {
+      "rule_id": "R010b",
+      "rule_name": "Series Capitalization",
+      "violations_found": 4,
+      "expected_min": 3,
+      "expected_max": 5,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 191,
+          "column": 16,
+          "message": "Funding rounds should be capitalized: 'Series A'",
+          "context": "... raised a series a round....",
+          "suggestion": "Change 'series a' to 'Series A'"
+        },
+        {
+          "line_number": 192,
+          "column": 6,
+          "message": "Funding rounds should be capitalized: 'Series B'",
+          "context": "...- The series b funding w...",
+          "suggestion": "Change 'series b' to 'Series B'"
+        },
+        {
+          "line_number": 193,
+          "column": 15,
+          "message": "Funding rounds should be capitalized: 'Series C'",
+          "context": "...nning for series c next year...",
+          "suggestion": "Change 'series c' to 'Series C'"
+        },
+        {
+          "line_number": 349,
+          "column": 26,
+          "message": "Funding rounds should be capitalized: 'Series A'",
+          "context": "...rs raised series a funding l...",
+          "suggestion": "Change 'series a' to 'Series A'"
+        }
+      ],
+      "notes": ""
+    },
+    "R010c": {
+      "rule_id": "R010c",
+      "rule_name": "US Abbreviation",
+      "violations_found": 2,
+      "expected_min": 2,
+      "expected_max": 4,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 201,
+          "column": 6,
+          "message": "Use 'US' instead of 'U.S.'",
+          "context": "...- The U.S. market is...",
+          "suggestion": "Change 'U.S.' to 'US'"
+        },
+        {
+          "line_number": 202,
+          "column": 15,
+          "message": "Use 'US' instead of 'U.S.'",
+          "context": "...ed in the U.S. since 202...",
+          "suggestion": "Change 'U.S.' to 'US'"
+        }
+      ],
+      "notes": ""
+    },
+    "R010d": {
+      "rule_id": "R010d",
+      "rule_name": "COVID-19 Reference",
+      "violations_found": 4,
+      "expected_min": 2,
+      "expected_max": 4,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 208,
+          "column": 4,
+          "message": "Use 'COVID-19' instead of 'COVID' or 'the pandemic'",
+          "context": "...### COVID Reference...",
+          "suggestion": "Change 'COVID' to 'COVID-19'"
+        },
+        {
+          "line_number": 209,
+          "column": 2,
+          "message": "Use 'COVID-19' instead of 'COVID' or 'the pandemic'",
+          "context": "...- COVID impacted ...",
+          "suggestion": "Change 'COVID' to 'COVID-19'"
+        },
+        {
+          "line_number": 210,
+          "column": 9,
+          "message": "Use 'COVID-19' instead of 'COVID' or 'the pandemic'",
+          "context": "...- During the pandemic, sales dr...",
+          "suggestion": "Change 'the pandemic' to 'COVID-19'"
+        },
+        {
+          "line_number": 212,
+          "column": 4,
+          "message": "Use 'COVID-19' instead of 'COVID' or 'the pandemic'",
+          "context": "...### COVID Reference...",
+          "suggestion": "Change 'COVID' to 'COVID-19'"
+        }
+      ],
+      "notes": ""
+    },
+    "R010e": {
+      "rule_id": "R010e",
+      "rule_name": "Ecommerce Spelling",
+      "violations_found": 4,
+      "expected_min": 3,
+      "expected_max": 5,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 217,
+          "column": 7,
+          "message": "Use 'ecommerce' (lowercase, no hyphen)",
+          "context": "...- This eCommerce platform ...",
+          "suggestion": "Change 'eCommerce' to 'ecommerce'"
+        },
+        {
+          "line_number": 218,
+          "column": 6,
+          "message": "Use 'ecommerce' (lowercase, no hyphen)",
+          "context": "...- The e-commerce solution ...",
+          "suggestion": "Change 'e-commerce' to 'ecommerce'"
+        },
+        {
+          "line_number": 219,
+          "column": 2,
+          "message": "Use 'ecommerce' (lowercase, no hyphen)",
+          "context": "...- E-Commerce sales inc...",
+          "suggestion": "Change 'E-Commerce' to 'ecommerce'"
+        },
+        {
+          "line_number": 219,
+          "column": 2,
+          "message": "Use 'ecommerce' (lowercase, no hyphen)",
+          "context": "...- E-Commerce sales inc...",
+          "suggestion": "Change 'E-Commerce' to 'ecommerce'"
+        }
+      ],
+      "notes": ""
+    },
+    "R010f": {
+      "rule_id": "R010f",
+      "rule_name": "Lidar Spelling",
+      "violations_found": 2,
+      "expected_min": 2,
+      "expected_max": 4,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 226,
+          "column": 11,
+          "message": "Use 'lidar' (lowercase)",
+          "context": "... They use LiDAR technolog...",
+          "suggestion": "Change 'LiDAR' to 'lidar'"
+        },
+        {
+          "line_number": 227,
+          "column": 6,
+          "message": "Use 'lidar' (lowercase)",
+          "context": "...- The LIDAR system is...",
+          "suggestion": "Change 'LIDAR' to 'lidar'"
+        }
+      ],
+      "notes": ""
+    },
+    "R010g": {
+      "rule_id": "R010g",
+      "rule_name": "Startup Spelling",
+      "violations_found": 2,
+      "expected_min": 2,
+      "expected_max": 4,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 234,
+          "column": 7,
+          "message": "Use 'startup' (one word, no hyphen)",
+          "context": "...- This start-up is promis...",
+          "suggestion": "Change 'start-up' to 'startup'"
+        },
+        {
+          "line_number": 235,
+          "column": 6,
+          "message": "Use 'startup' (one word, no hyphen)",
+          "context": "...- The start up scene is ...",
+          "suggestion": "Change 'start up' to 'startup'"
+        }
+      ],
+      "notes": ""
+    },
+    "R011": {
+      "rule_id": "R011",
+      "rule_name": "Time Format",
+      "violations_found": 4,
+      "expected_min": 3,
+      "expected_max": 5,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 246,
+          "column": 20,
+          "message": "Use lowercase 'a.m.' or 'p.m.' with periods",
+          "context": "...ing is at 3:00 PM....",
+          "suggestion": "Change '3:00 PM' to '3:00 p.m.'"
+        },
+        {
+          "line_number": 247,
+          "column": 23,
+          "message": "Use lowercase 'a.m.' or 'p.m.' with periods",
+          "context": "...starts at 9:30 AM....",
+          "suggestion": "Change '9:30 AM' to '9:30 a.m.'"
+        },
+        {
+          "line_number": 248,
+          "column": 14,
+          "message": "Use lowercase 'a.m.' or 'p.m.' with periods",
+          "context": "...adline is 5:45 PM today....",
+          "suggestion": "Change '5:45 PM' to '5:45 p.m.'"
+        },
+        {
+          "line_number": 349,
+          "column": 56,
+          "message": "Use lowercase 'a.m.' or 'p.m.' with periods",
+          "context": "...t year at 2:00 PM (approxim...",
+          "suggestion": "Change '2:00 PM' to '2:00 p.m.'"
+        }
+      ],
+      "notes": ""
+    },
+    "R012": {
+      "rule_id": "R012",
+      "rule_name": "Possessive S",
+      "violations_found": 8,
+      "expected_min": 2,
+      "expected_max": 10,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 264,
+          "column": 10,
+          "message": "Add 's' for possessive of singular noun ending in 's'",
+          "context": "...- This is Harris' company....",
+          "suggestion": "Change 'Harris'' to 'Harris's'"
+        },
+        {
+          "line_number": 265,
+          "column": 2,
+          "message": "Add 's' for possessive of singular noun ending in 's'",
+          "context": "...- Chainalysis' technolog...",
+          "suggestion": "Change 'Chainalysis'' to 'Chainalysis's'"
+        },
+        {
+          "line_number": 266,
+          "column": 6,
+          "message": "Add 's' for possessive of singular noun ending in 's'",
+          "context": "...- The business' growth is...",
+          "suggestion": "Change 'business'' to 'business's'"
+        },
+        {
+          "line_number": 274,
+          "column": 23,
+          "message": "Add 's' for possessive of singular noun ending in 's'",
+          "context": "...essives: \"companies' revenues\"...",
+          "suggestion": "Change 'companies'' to 'companies's'"
+        },
+        {
+          "line_number": 290,
+          "column": 6,
+          "message": "Add 's' for possessive of singular noun ending in 's'",
+          "context": "...- The 1990s' impact wa...",
+          "suggestion": "Change '1990s'' to '1990s's'"
+        },
+        {
+          "line_number": 352,
+          "column": 6,
+          "message": "Add 's' for possessive of singular noun ending in 's'",
+          "context": "...- The companies' joint ven...",
+          "suggestion": "Change 'companies'' to 'companies's'"
+        },
+        {
+          "line_number": 353,
+          "column": 2,
+          "message": "Add 's' for possessive of singular noun ending in 's'",
+          "context": "...- James' book vs J...",
+          "suggestion": "Change 'James'' to 'James's'"
+        },
+        {
+          "line_number": 353,
+          "column": 56,
+          "message": "Add 's' for possessive of singular noun ending in 's'",
+          "context": "...ould flag James')...",
+          "suggestion": "Change 'James'' to 'James's'"
+        }
+      ],
+      "notes": ""
+    },
+    "R013a": {
+      "rule_id": "R013a",
+      "rule_name": "Decades Apostrophe",
+      "violations_found": 3,
+      "expected_min": 2,
+      "expected_max": 4,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 282,
+          "column": 6,
+          "message": "Decades should not have apostrophes before 's'",
+          "context": "...- The 1990's were grea...",
+          "suggestion": "Change '1990's' to '1990s'"
+        },
+        {
+          "line_number": 284,
+          "column": 12,
+          "message": "Decades should not have apostrophes before 's'",
+          "context": "...The early 2000's saw rapid...",
+          "suggestion": "Change '2000's' to '2000s'"
+        },
+        {
+          "line_number": 293,
+          "column": 29,
+          "message": "Decades should not have apostrophes before 's'",
+          "context": "...sessive: \"1990's impact\" (...",
+          "suggestion": "Change '1990's' to '1990s'"
+        }
+      ],
+      "notes": ""
+    },
+    "R013b": {
+      "rule_id": "R013b",
+      "rule_name": "Short Decades Apostrophe",
+      "violations_found": 1,
+      "expected_min": 1,
+      "expected_max": 3,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 283,
+          "column": 17,
+          "message": "Short decades should not have apostrophes before 's'",
+          "context": "... from the '80's is popula...",
+          "suggestion": "Change ''80's' to ''80s'"
+        }
+      ],
+      "notes": ""
+    },
+    "R014": {
+      "rule_id": "R014",
+      "rule_name": "Currency Range Format",
+      "violations_found": 3,
+      "expected_min": 3,
+      "expected_max": 5,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 300,
+          "column": 15,
+          "message": "Spell out numbers 1-9 in currency ranges and repeat currency symbol",
+          "context": "...uation of $5 million - $10 million....",
+          "suggestion": "Change to '$five million - $10 million'"
+        },
+        {
+          "line_number": 302,
+          "column": 18,
+          "message": "Spell out numbers 1-9 in currency ranges and repeat currency symbol",
+          "context": "...g between $1 million - $15 million....",
+          "suggestion": "Change to '$one million - $15 million'"
+        },
+        {
+          "line_number": 349,
+          "column": 79,
+          "message": "Spell out numbers 1-9 in currency ranges and repeat currency symbol",
+          "context": "...oximately $5 million - $10 million.)...",
+          "suggestion": "Change to '$five million - $10 million'"
+        }
+      ],
+      "notes": ""
+    },
+    "R015": {
+      "rule_id": "R015",
+      "rule_name": "Parenthetical Period Placement",
+      "violations_found": 4,
+      "expected_min": 3,
+      "expected_max": 5,
+      "status": "PASS",
+      "violations": [
+        {
+          "line_number": 319,
+          "column": 16,
+          "message": "Periods should go after parenthetical statements, not inside",
+          "context": "... is wrong (don't do it like this.)...",
+          "suggestion": "Change '(don't do it like this.)' to '(don't do it like this).'"
+        },
+        {
+          "line_number": 320,
+          "column": 18,
+          "message": "Periods should go after parenthetical statements, not inside",
+          "context": "...r example (with period inside.)...",
+          "suggestion": "Change '(with period inside.)' to '(with period inside).'"
+        },
+        {
+          "line_number": 330,
+          "column": 37,
+          "message": "Periods should go after parenthetical statements, not inside",
+          "context": "...entheses. (These are okay as standalone.)...",
+          "suggestion": "Change '(These are okay as standalone.)' to '(These are okay as standalone).'"
+        },
+        {
+          "line_number": 349,
+          "column": 64,
+          "message": "Periods should go after parenthetical statements, not inside",
+          "context": "...t 2:00 PM (approximately ...5 million - $10 million.)...",
+          "suggestion": "Change '(approximately $5 million - $10 million.)' to '(approximately $5 million - $10 million).'"
+        }
+      ],
+      "notes": ""
+    }
+  },
+  "execution_time": 0.15437006950378418
+}
